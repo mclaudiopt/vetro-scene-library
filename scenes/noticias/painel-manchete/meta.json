@@ -1,0 +1,24 @@
+{
+ "name": "painel-manchete",
+ "kind": "noticias",
+ "author": "vetro-exemplos",
+ "version": "1.0.0",
+ "license": "CC0-1.0",
+ "description": "Painel no canto superior direito: origem com imagem, hora e manchete em duas linhas que entram a deslizar.",
+ "formatVersion": 1,
+ "placeholders": [
+  "accent",
+  "line1",
+  "line2",
+  "source",
+  "time"
+ ],
+ "sampleFictional": true,
+ "sample": {
+  "source": "Gazeta do Vale",
+  "time": "10:42",
+  "accent": "4a9bff",
+  "line1": "Ponte nova abre ao transito",
+  "line2": "na proxima segunda-feira"
+ }
+}

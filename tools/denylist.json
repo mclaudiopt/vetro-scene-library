@@ -1,0 +1,11 @@
+{
+ "note": "Best-effort safety net, matched as whole words without accents or case. Human review in the pull request is the real check. Add words, never remove them.",
+ "words": [
+  "benfica", "sporting", "porto", "braga", "guimaraes", "boavista", "famalicao", "estoril", "arouca", "nacional", "maritimo", "belenenses", "academica", "setubal", "farense",
+  "real madrid", "atletico madrid", "barcelona", "manchester", "liverpool", "chelsea", "arsenal", "tottenham", "juventus", "ac milan", "bayern", "dortmund", "psg", "ajax", "flamengo", "boca juniors", "river plate",
+  "premier league", "la liga", "liga portugal", "primeira liga", "serie a", "bundesliga", "ligue 1", "uefa", "fifa", "champions league", "europa league", "taca de portugal", "mundial", "euro 2024",
+  "espn", "sport tv", "sporttv", "dazn", "rtp", "sic", "tvi", "cmtv", "bola tv", "eleven sports", "sky sports", "bbc", "cnn", "eurosport",
+  "nike", "adidas", "puma", "emirates", "betano", "bwin", "betclic", "meo", "vodafone", "samsung", "netflix", "disney", "coca cola", "pepsi", "red bull", "heineken", "sagres", "super bock",
+  "publico", "observador", "expresso", "jornal de noticias", "correio da manha", "ipma", "anepc", "reuters", "lusa"
+ ]
+}

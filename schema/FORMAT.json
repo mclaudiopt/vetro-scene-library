@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "name": "vetro-scene",
+ "sourceOfTruth": "Notification Center (hub). This folder only holds a copy to validate contributions.",
+ "copiedFrom": "nc-prova-marcador (prototype), scene.js + template.js + scene.schema.json, 2026-12-03",
+ "hubVersionThatDefinesIt": "0.31.0 (in progress, not released); confirm before publishing the library",
+ "limits": { "elements": 40, "images": 3, "animated": 12, "bytes": 4096, "text": 32 }
+}

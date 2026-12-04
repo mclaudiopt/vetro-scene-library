@@ -1,0 +1,22 @@
+{
+ "name": "tempo-canto",
+ "kind": "tempo",
+ "author": "vetro-exemplos",
+ "version": "1.0.0",
+ "license": "CC0-1.0",
+ "description": "Tempo atual no canto superior direito: icone por image, temperatura, local e estado; uma barra vermelha pulsa se houver aviso (alert).",
+ "formatVersion": 1,
+ "placeholders": [
+  "alert",
+  "condition",
+  "place",
+  "temp"
+ ],
+ "sampleFictional": true,
+ "sample": {
+  "temp": "18 C",
+  "place": "Vila Serena",
+  "condition": "Pouco nublado",
+  "alert": ""
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "lembrete-canto",
+ "kind": "lembrete",
+ "author": "vetro-exemplos",
+ "version": "1.0.0",
+ "license": "CC0-1.0",
+ "description": "Cartao no canto inferior direito com a palavra LEMBRETE, o titulo e quando; a cor pulsa durante alguns segundos.",
+ "formatVersion": 1,
+ "placeholders": [
+  "accent",
+  "pulse",
+  "title",
+  "when"
+ ],
+ "sampleFictional": true,
+ "sample": {
+  "accent": "7a3db8",
+  "pulse": "a96cf0",
+  "title": "Tirar o lixo",
+  "when": "Hoje as 21:00"
+ }
+}

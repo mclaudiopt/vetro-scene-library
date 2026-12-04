@@ -1,0 +1,30 @@
+{
+ "name": "barra-intervalo",
+ "kind": "golo",
+ "author": "vetro-exemplos",
+ "version": "1.0.0",
+ "license": "CC0-1.0",
+ "description": "Barra inferior com os dois clubes, emblemas, resultado e a fase do jogo (intervalo, fim). Emblemas e competicao por image, image2, image3.",
+ "formatVersion": 1,
+ "placeholders": [
+  "left.colour",
+  "left.name",
+  "phase",
+  "right.colour",
+  "right.name",
+  "score"
+ ],
+ "sampleFictional": true,
+ "sample": {
+  "left": {
+   "name": "FALCOES",
+   "colour": "00954f"
+  },
+  "right": {
+   "name": "LOBOS",
+   "colour": "1b3a8a"
+  },
+  "score": "1 - 0",
+  "phase": "INTERVALO"
+ }
+}

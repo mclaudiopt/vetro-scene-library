@@ -1,0 +1,20 @@
+{
+ "name": "faixa-simples",
+ "kind": "noticias",
+ "author": "vetro-exemplos",
+ "version": "1.0.0",
+ "license": "CC0-1.0",
+ "description": "Uma linha de texto numa faixa colorida em baixo, que sobe.",
+ "formatVersion": 1,
+ "placeholders": [
+  "accent",
+  "ink",
+  "title"
+ ],
+ "sampleFictional": true,
+ "sample": {
+  "title": "Aviso de exemplo",
+  "accent": "0c1226",
+  "ink": "ffffff"
+ }
+}

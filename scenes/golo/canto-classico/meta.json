@@ -1,0 +1,42 @@
+{
+ "name": "canto-classico",
+ "kind": "golo",
+ "author": "vetro-exemplos",
+ "version": "1.0.0",
+ "license": "CC0-1.0",
+ "description": "Marcador no canto: dois lados com emblema, sigla e resultado, relogio e linha do evento que desliza; o lado com hl cresce, o emblema salta e o resultado salta.",
+ "formatVersion": 1,
+ "placeholders": [
+  "clock",
+  "label",
+  "labelColour",
+  "labelInk",
+  "left.colour",
+  "left.hl",
+  "left.short",
+  "left.value",
+  "right.colour",
+  "right.hl",
+  "right.short",
+  "right.value"
+ ],
+ "sampleFictional": true,
+ "sample": {
+  "left": {
+   "short": "FAL",
+   "value": "1",
+   "colour": "00954f",
+   "hl": "1"
+  },
+  "right": {
+   "short": "LOB",
+   "value": "0",
+   "colour": "1b3a8a",
+   "hl": ""
+  },
+  "clock": "47'",
+  "label": "GOLO! · J. Exemplo",
+  "labelColour": "16a34a",
+  "labelInk": "ffffff"
+ }
+}

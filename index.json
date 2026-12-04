@@ -1,0 +1,151 @@
+{
+ "format": "vetro-scene-library-index",
+ "v": 1,
+ "sceneFormat": 1,
+ "count": 6,
+ "note": "sha256 = hash of the three file hashes of the entry (line ends normalised to LF); signing the index like the Vetro catalogue is still to be decided",
+ "entries": [
+  {
+   "id": "golo/barra-intervalo",
+   "path": "scenes/golo/barra-intervalo",
+   "name": "barra-intervalo",
+   "kind": "golo",
+   "version": "1.0.0",
+   "author": "vetro-exemplos",
+   "license": "CC0-1.0",
+   "description": "Barra inferior com os dois clubes, emblemas, resultado e a fase do jogo (intervalo, fim). Emblemas e competicao por image, image2, image3.",
+   "placeholders": [
+    "left.colour",
+    "left.name",
+    "phase",
+    "right.colour",
+    "right.name",
+    "score"
+   ],
+   "files": {
+    "meta.json": "4d0c7111e5b0a2a21d1bdc58d809cc38bca70e49eb281b085d537964fedc2d61",
+    "scene.json": "b9af56b3e4a2da7c78e8cd86c57e85152f81c51aba5576068b458bb2634a3cec",
+    "thumbnail.svg": "9a49baae3c0802db7549da9859166b373743e982197ab2f24f7661e7e7b3d15c"
+   },
+   "sha256": "a857467b6b8f3415172ae85302acb55210b9849f957aa7dfb606ba84cbbeb863"
+  },
+  {
+   "id": "golo/canto-classico",
+   "path": "scenes/golo/canto-classico",
+   "name": "canto-classico",
+   "kind": "golo",
+   "version": "1.0.0",
+   "author": "vetro-exemplos",
+   "license": "CC0-1.0",
+   "description": "Marcador no canto: dois lados com emblema, sigla e resultado, relogio e linha do evento que desliza; o lado com hl cresce, o emblema salta e o resultado salta.",
+   "placeholders": [
+    "clock",
+    "label",
+    "labelColour",
+    "labelInk",
+    "left.colour",
+    "left.hl",
+    "left.short",
+    "left.value",
+    "right.colour",
+    "right.hl",
+    "right.short",
+    "right.value"
+   ],
+   "files": {
+    "meta.json": "d3faef3bb8c97930f501cd8d2532e8b54166d4f9142475510a8e4536668aeda9",
+    "scene.json": "3e796f5b5c82d360eb18088dd0cdfcf26a87421d735f95256800f54dd46c61c3",
+    "thumbnail.svg": "c7e51c704d1d23cdb15f4ffdd8cdd2f0d98ffc16e03a52fcfa78cd977699aa5f"
+   },
+   "sha256": "488ef2a5bfb8cc828cf0007dc8850faa4b10c3a9a182dbc87fbfe17cc1f66fc4"
+  },
+  {
+   "id": "lembrete/lembrete-canto",
+   "path": "scenes/lembrete/lembrete-canto",
+   "name": "lembrete-canto",
+   "kind": "lembrete",
+   "version": "1.0.0",
+   "author": "vetro-exemplos",
+   "license": "CC0-1.0",
+   "description": "Cartao no canto inferior direito com a palavra LEMBRETE, o titulo e quando; a cor pulsa durante alguns segundos.",
+   "placeholders": [
+    "accent",
+    "pulse",
+    "title",
+    "when"
+   ],
+   "files": {
+    "meta.json": "7d2ed29f148ef8d0fa77d70f3e63cbb9b46658e1856a0b8bcbd36480d10876d0",
+    "scene.json": "2a6baac277a002689da6b633e13ac51551686a9ab46bfa3dc4655ccde7218023",
+    "thumbnail.svg": "c1b35c369b9bb8a92493337b8adea3c9e654dfcd22cc39bb37e726c8c9beccce"
+   },
+   "sha256": "94246fed06cfca98d540b82a8a2d29f49dd5bc99c108212e75193ce2ed2be933"
+  },
+  {
+   "id": "noticias/faixa-simples",
+   "path": "scenes/noticias/faixa-simples",
+   "name": "faixa-simples",
+   "kind": "noticias",
+   "version": "1.0.0",
+   "author": "vetro-exemplos",
+   "license": "CC0-1.0",
+   "description": "Uma linha de texto numa faixa colorida em baixo, que sobe.",
+   "placeholders": [
+    "accent",
+    "ink",
+    "title"
+   ],
+   "files": {
+    "meta.json": "ea13a317953ac685c0a18c8583d3b6ea54f97762eb885e9db67ccf06b85bbd30",
+    "scene.json": "3a884065e21940dc181016a84c53fe7a6b6d1148d65bf856a15ec2085957d800",
+    "thumbnail.svg": "6c7cb2ad9fa2e09ede056b02530d4a59419650f2089b6e3f8ffb189a8770c83e"
+   },
+   "sha256": "71e3939a47d34555f53821b5a369216b2dd492c7b00c604821d1a7b79b1dbf3e"
+  },
+  {
+   "id": "noticias/painel-manchete",
+   "path": "scenes/noticias/painel-manchete",
+   "name": "painel-manchete",
+   "kind": "noticias",
+   "version": "1.0.0",
+   "author": "vetro-exemplos",
+   "license": "CC0-1.0",
+   "description": "Painel no canto superior direito: origem com imagem, hora e manchete em duas linhas que entram a deslizar.",
+   "placeholders": [
+    "accent",
+    "line1",
+    "line2",
+    "source",
+    "time"
+   ],
+   "files": {
+    "meta.json": "39f3b6d320d530766379a8033b7695a4a358692e8e1adf291951848ef3aede88",
+    "scene.json": "03400ca9f2965e2f74e7a4d596c3437947c8f3283fa41e098b01b5e830d1ec0c",
+    "thumbnail.svg": "74dd91530ed38d72417ec3ad40e779dd485fa5eab80a69cfbd780150c8a8888e"
+   },
+   "sha256": "4fe26cc75daea9f9ef81d59d12bcff8aff7ad597ad12501f5205542efd3c59d0"
+  },
+  {
+   "id": "tempo/tempo-canto",
+   "path": "scenes/tempo/tempo-canto",
+   "name": "tempo-canto",
+   "kind": "tempo",
+   "version": "1.0.0",
+   "author": "vetro-exemplos",
+   "license": "CC0-1.0",
+   "description": "Tempo atual no canto superior direito: icone por image, temperatura, local e estado; uma barra vermelha pulsa se houver aviso (alert).",
+   "placeholders": [
+    "alert",
+    "condition",
+    "place",
+    "temp"
+   ],
+   "files": {
+    "meta.json": "f3d074d4e6b3d76d04fa28856fc733569c31e61689fd9bd824900c83e032e23c",
+    "scene.json": "db5a8b544a9fc46e67f2d2414cc07724a01e001cb3e7d00d33542929949180bb",
+    "thumbnail.svg": "b579758daba12ee40ef6724bb8c62acc586a3cf6fa7fc9bd2de705f32640605f"
+   },
+   "sha256": "02e6e18849ed5e6be752c18d7082d8cd3ed02feb7372a045537e4171c5820700"
+  }
+ ]
+}

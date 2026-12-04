@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="480" height="270" role="img" aria-label="Preview with fictitious data">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27405a"/><stop offset="0.6" stop-color="#10202e"/><stop offset="1" stop-color="#3a5a3a"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<g transform="translate(510 950)">
+<rect x="0" y="0" width="900" height="70" fill="#0c1226" fill-opacity="0.7"/>
+<text x="20" y="48" font-family="sans-serif" font-size="36" fill="#ffffff" text-anchor="start">Aviso de exemplo</text>
+</g></svg>

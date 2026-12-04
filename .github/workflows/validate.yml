@@ -1,0 +1,25 @@
+# Written but NOT active: this folder has no remote and nothing was pushed.
+# It starts to run only if the repository is published to GitHub (needs Marcelo's yes).
+name: validate-scenes
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Contribution rules (data only, no images or marks, no personal data, limits, licence, author)
+        run: node tools/validate.js
+      - name: Thumbnails are up to date
+        run: node tools/make-thumbnails.js --check
+      - name: Index and checksums match the files
+        run: node tools/build-index.js --check
+      - name: Tests of the validator and of the index generator
+        run: node --test tests/

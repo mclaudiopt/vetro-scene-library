@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="480" height="270" role="img" aria-label="Preview with fictitious data">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27405a"/><stop offset="0.6" stop-color="#10202e"/><stop offset="1" stop-color="#3a5a3a"/></linearGradient></defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<g transform="translate(60 60)">
+<rect x="0" y="0" width="14" height="70" fill="#00954f" fill-opacity="0.55"/>
+<rect x="14" y="0" width="70" height="70" fill="#ffffff" fill-opacity="0.55"/>
+<rect x="84" y="0" width="250" height="70" fill="#0c1226" fill-opacity="0.55"/>
+<rect x="20" y="6" width="58" height="58" rx="12" fill="#8895a7" fill-opacity="0.85"/>
+<text x="49" y="41" font-family="sans-serif" font-size="19" fill="#10202e" text-anchor="middle">image</text>
+<text x="209" y="49" font-family="sans-serif" font-size="40" fill="#ffffff" text-anchor="middle">FAL</text>
+<rect x="0" y="70" width="14" height="70" fill="#1b3a8a" fill-opacity="0.55"/>
+<rect x="14" y="70" width="70" height="70" fill="#ffffff" fill-opacity="0.55"/>
+<rect x="84" y="70" width="250" height="70" fill="#0c1226" fill-opacity="0.55"/>
+<rect x="20" y="76" width="58" height="58" rx="12" fill="#8895a7" fill-opacity="0.85"/>
+<text x="49" y="111" font-family="sans-serif" font-size="19" fill="#10202e" text-anchor="middle">image2</text>
+<text x="209" y="119" font-family="sans-serif" font-size="40" fill="#ffffff" text-anchor="middle">LOB</text>
+<rect x="334" y="0" width="96" height="140" fill="#f2f4f8" fill-opacity="0.55"/>
+<text x="382" y="52" font-family="sans-serif" font-size="48" fill="#0c1226" text-anchor="middle">1</text>
+<text x="382" y="122" font-family="sans-serif" font-size="48" fill="#0c1226" text-anchor="middle">0</text>
+<rect x="14" y="69" width="416" height="3" fill="#4a78c8" fill-opacity="0.55"/>
+<rect x="0" y="140" width="430" height="52" fill="#d9dee8" fill-opacity="0.55"/>
+<rect x="8" y="146" width="40" height="40" rx="8" fill="#8895a7" fill-opacity="0.85"/>
+<text x="28" y="172" font-family="sans-serif" font-size="13" fill="#10202e" text-anchor="middle">image3</text>
+<text x="195" y="178" font-family="sans-serif" font-size="34" fill="#0c1226" text-anchor="middle">47'</text>
+<rect x="0" y="192" width="430" height="56" fill="#16a34a" fill-opacity="0.55"/>
+<text x="215" y="231" font-family="sans-serif" font-size="30" fill="#ffffff" text-anchor="middle">GOLO! · J. Exemplo</text>
+</g></svg>
