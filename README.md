@@ -48,11 +48,11 @@ Ler o [CONTRIBUTING.md](CONTRIBUTING.md). Em resumo: só dados JSON, dados fict�
 ## Licença
 [LICENSE](LICENSE): código e documentação em MIT; cada cena declara a sua licença (CC0-1.0 ou MIT) no `meta.json`.
 
-## Por decidir (Marcelo)
-1. **Onde vive o "importar".** Recomendado: no hub, como arquivo genérico de cenas (o Shard escolhe por identificador, por exemplo `golo/canto-classico`, e envia os dados). Alternativa: em cada Shard (código repetido). Ver secção 10 do plano `docs/plano-integrado-nc-shards.md`.
-2. **Assinar o `index.json`** como o catálogo do Vetro antes de um Shard confiar nele.
-3. **Nome do repositório e titular dos direitos** (o `LICENSE` diz "Contributors" por omissão).
-4. **Versão do formato:** a cópia do validador vem do protótipo; a fonte de verdade é a do NC (0.31.0 em curso). Confirmar quando sair.
+## Decisões (2026-12-04)
+1. **Importar:** vive no hub, como arquivo genérico de cenas: o Shard escolhe por identificador (por exemplo `golo/canto-classico`) e envia os dados; o hub volta a validar a cena ao desenhar.
+2. **Assinatura:** o `index.json` é assinado como o catálogo do Vetro antes de um Shard confiar nele (a fazer quando o catálogo definir o formato da assinatura).
+3. **Direitos de autor:** o `LICENSE` continua com "Contributors" até o Marcelo indicar o titular (não se inventa).
+4. **Versão do formato:** a do Notification Center 0.31.3 (a instalada nas TVs).
 
-## Publicar mais tarde (só com o sim do Marcelo)
-Nada disto foi feito: criar o repositório público no GitHub, fazer o primeiro commit a partir desta pasta, ativar o `validate.yml` (corre sozinho ao existir no GitHub), proteger o ramo principal com revisão obrigatória, e só depois abrir contribuições. Antes: rever `LICENSE`, o nome e a decisão da importação.
+## Estado
+Publicado em https://github.com/mclaudiopt/vetro-scene-library (2026-12-04). Falta ativar a proteção do ramo principal com revisão obrigatória antes de abrir contribuições.

@@ -2,7 +2,7 @@
  "name": "vetro-scene-library",
  "version": "0.1.0",
  "private": true,
- "description": "Ready-made scenes (data only) for the Vetro Notification Center. Local skeleton, not published.",
+ "description": "Ready-made scenes (data only) for the Vetro Notification Center.",
  "license": "MIT",
  "scripts": {
   "validate": "node tools/validate.js",
@@ -13,5 +13,7 @@
   "test": "node --test tests/",
   "ci": "npm run validate && npm run thumbs:check && npm run index:check && npm test"
  },
- "engines": { "node": ">=18" }
+ "engines": {
+  "node": ">=18"
+ }
 }
